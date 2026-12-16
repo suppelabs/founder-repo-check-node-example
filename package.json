@@ -1,0 +1,10 @@
+{
+  "name": "cart-example",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
